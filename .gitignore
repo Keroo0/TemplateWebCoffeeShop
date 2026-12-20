@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+*.figcraft
+design-previews/
+Bricks-Preview.html
+assets/drinks/sources/
+.DS_Store
